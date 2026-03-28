@@ -1,4 +1,5 @@
 # AngryVPN Cloudflare Monorepo
+[![Checked with Biome](https://img.shields.io/badge/Checked_with-Biome-60a5fa?style=flat&logo=biome)](https://biomejs.dev)
 
 AngryVPN is a Cloudflare-first monorepo for a Telegram-driven VPN commerce and operations platform.
 

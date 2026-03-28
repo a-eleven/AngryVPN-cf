@@ -1,0 +1,21 @@
+{
+  "name": "angryvpn-cf",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Cloudflare monorepo for AngryVPN.",
+  "type": "module",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "format": "turbo run format",
+    "check": "turbo run lint typecheck"
+  },
+  "packageManager": "pnpm@10.30.3",
+  "devDependencies": {
+    "@biomejs/biome": "2.4.9",
+    "turbo": "^2.8.21",
+    "typescript": "^6.0.2"
+  }
+}
