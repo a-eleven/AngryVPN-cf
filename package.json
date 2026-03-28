@@ -6,6 +6,9 @@
   "type": "module",
   "scripts": {
     "dev": "turbo run dev --parallel",
+    "dev:telegram": "turbo -F telegram-bot run dev",
+    "dev:dashboard": "turbo -F dashboard run dev",
+    "dev:data-services": "turbo -F data-services run dev",
     "build": "turbo run build",
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck",
@@ -15,6 +18,8 @@
   "packageManager": "pnpm@10.30.3",
   "devDependencies": {
     "@biomejs/biome": "2.4.9",
+    "@cloudflare/workers-types": "^4.20260317.1",
+    "@types/node": "^25.5.0",
     "turbo": "^2.8.21",
     "typescript": "^6.0.2"
   }
