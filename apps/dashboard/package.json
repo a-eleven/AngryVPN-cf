@@ -1,6 +1,7 @@
 {
   "name": "@angryvpn/dashboard",
   "private": true,
+  "version": "0.1.0",
   "description": "TanStack Start dashboard for AngryVPN.",
   "type": "module",
   "imports": {
